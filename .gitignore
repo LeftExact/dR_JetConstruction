@@ -1,0 +1,22 @@
+# Lake build artifacts
+/.lake
+.lake/
+
+# Agent-side material (not part of the public Lean library)
+prompt/
+references/
+.freebuff/
+
+# Agent / IDE configuration (local working files, not for public push)
+.archon/
+.claude/
+.cursor/
+.mcp.json
+.vscode/
+archon-protected.yaml
+
+# Reference PDFs (copyrighted papers, not redistributed)
+MyProject/*.pdf
+
+# de Rham–Witt notes and code (kept local; not pushed to GitHub yet)
+MyProject/dRW_LZ/
