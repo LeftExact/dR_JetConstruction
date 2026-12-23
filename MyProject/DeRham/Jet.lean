@@ -2,7 +2,7 @@ import Mathlib.LinearAlgebra.Alternating.Uncurry.Fin
 import MyProject.DeRham.ExteriorDeriv
 
 /-!
-# Jet modules and the well-defined exterior derivative (construction skeleton)
+# Jet modules and the well-defined exterior derivative
 
 The de Rham differential `d : Ω^{p+1} → Ω^{p+2}` is `R`-linear but not `S`-linear, so it
 cannot be obtained from `S`-multilinear alternating maps directly. The classical fix:

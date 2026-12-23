@@ -131,11 +131,3 @@ theorem wedgeLeftVectorLM_map_smul_s (n : ℕ) (a : Ω[S⁄R]) (f : S) (ω : Ome
 end KaehlerDeriv
 
 end DeRham
-
-/-!
-The obsolete hybrid `exteriorDerivSucc` / `exteriorDerivSuccAltLM` / `exteriorDerivSuccLM`
-path (S-linear alternating maps + monomial case-split) has been removed. It could not define
-a true de Rham differential (`d` is not S-linear; the Alt branch was identically zero). The
-correct construction is the jet exterior derivative in `MyProject.DeRham.Jet`, wired into
-`MyProject.DeRham.Complex`.
--/
