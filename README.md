@@ -123,7 +123,7 @@ where the last map is the second projection. That projection is only `R`-linear,
 
 ## Comparison with Riou's construction
 
-Joël Riou's Mathlib pull request [#18551](https://github.com/leanprover-community/mathlib4/pull/18551) (opened in November 2024, closed without being merged) constructs the same complex in the same generality: any commutative ring `R` and commutative `R`-algebra `S`, with no further hypothesis.
+Joël Riou's Mathlib pull request [#18551](https://github.com/leanprover-community/mathlib4/pull/18551) (opened on 2 November 2024, closed on 24 October 2026 without being merged) constructs the same complex in the same generality: any commutative ring `R` and commutative `R`-algebra `S`, with no further hypothesis.
 In both, `d` is determined by `d(s · dg₁ ∧ ⋯ ∧ dgₙ) = ds ∧ dg₁ ∧ ⋯ ∧ dgₙ`, `d² = 0` is proved, and the result is a `CochainComplex (ModuleCat R) ℕ`.
 The difficulty is also the same: `d` is not `S`-linear, so one has to show that this formula is well defined.
 
@@ -145,10 +145,13 @@ Neither one treats the product on `Ω^•` or functoriality.
 
 This project was set up with the Mathlib of 16 June 2026 and first pushed to GitHub on 20 August 2026. The dates below say when each file was first added to its public repository.
 
-- **Mathlib** has the [Kähler differentials](https://github.com/leanprover-community/mathlib4/blob/master/Mathlib/RingTheory/Kaehler/Basic.lean) and the [exterior powers](https://github.com/leanprover-community/mathlib4/blob/master/Mathlib/LinearAlgebra/ExteriorPower/Basic.lean) used here. As of December 2026 it does not contain the algebraic de Rham complex.
+**At the time of my construction, the constructions in Tau Ceti and AxiomMath/Stacks listed below were not available, and Mathlib did not contain the algebraic de Rham complex.**
+Riou's pull request, compared above, was already open but not merged.
+
+- **Mathlib** has the [Kähler differentials](https://github.com/leanprover-community/mathlib4/blob/master/Mathlib/RingTheory/Kaehler/Basic.lean) (8 July 2023) and the [exterior powers](https://github.com/leanprover-community/mathlib4/blob/master/Mathlib/LinearAlgebra/ExteriorPower/Basic.lean) (4 December 2024) used here. As of 23 December 2026, it does not contain the algebraic de Rham complex.
 - **Tau Ceti**, [`Kaehler/DeRham/Basic.lean`](https://github.com/TauCetiProject/TauCeti/blob/main/TauCeti/RingTheory/Kaehler/DeRham/Basic.lean) (21 November 2026), constructs `d` on the whole exterior algebra of `Ω[S⁄R]`. It proves the graded Leibniz rule, uniqueness of `d`, the universal property as a differential graded algebra, and functoriality. It is the better choice for further work.
 - **AxiomMath/Stacks**, [`RingTheory/DeRham/Complex.lean`](https://github.com/AxiomMath/Stacks/blob/main/StacksFrontier/RingTheory/DeRham/Complex.lean) (4 November 2026), follows the Stacks Project, [Tag 0FKF](https://stacks.math.columbia.edu/tag/0FKF). It gives the same complex as a `CochainComplex` of modules and proves that the rule for `d` on monomials determines it.
-- **[dRW_LZ](https://github.com/LeftExact/dRW_LZ)** uses the jet technique of this repository for the divided power de Rham complex, and adds the product and functoriality.
+- **[dRW_LZ](https://github.com/LeftExact/dRW_LZ)** (13 December 2026) uses the jet technique of this repository for the divided power de Rham complex, and adds the product and functoriality.
 
 ## Building
 
@@ -165,7 +168,7 @@ lake build           # builds the library MyProject and the executable my_projec
 lake exe my_project  # prints a success message
 ```
 
-The code does not compile against Mathlib of 27 August 2026 or of December 2026.
+The code does not compile against the Mathlib of 27 August 2026 or of 18 December 2026.
 
 ## Development
 
