@@ -1,5 +1,7 @@
 # The algebraic de Rham complex in Lean 4, via jet modules
 
+[![Lean Action CI](https://github.com/LeftExact/dR_JetConstruction/actions/workflows/lean_action_ci.yml/badge.svg?branch=main)](https://github.com/LeftExact/dR_JetConstruction/actions/workflows/lean_action_ci.yml)
+
 A Lean 4 formalization, built on Mathlib, of the algebraic de Rham complex of a commutative algebra.
 For commutative rings `R → S` it constructs an `R`-linear exterior derivative on the exterior powers of the Kähler differentials, proves `d² = 0`, and packages the result as a cochain complex of `R`-modules.
 No smoothness or finiteness is assumed.
